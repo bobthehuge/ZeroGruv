@@ -1,0 +1,7 @@
+id = "zero-gruv-theme"
+name = "Zero Gruv Theme"
+description = "A clean and secure theme for Zed featuring dark variants with excellent readability and professional color schemes but with gruvbox hard syntax ccoloring"
+version = "0.0.1"
+schema_version = 1
+authors = ["bobthehuge"]
+repository = "https://github.com/yannickboog/zero-trust-theme"
